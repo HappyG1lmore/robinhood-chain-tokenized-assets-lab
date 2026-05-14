@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.wallets/
+private-keys*
+secrets*
+node_modules/
+out/
+cache/
+artifacts/
+coverage/
+dist/
+build/
